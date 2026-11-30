@@ -1,0 +1,46 @@
+1|Mie Instan|Indomie Goreng|Indomaret|3500
+2|Mie Instan|Indomie Goreng|Alfamart|3600
+3|Mie Instan|Indomie Goreng|Superindo|3400
+4|Mie Instan|Indomie Goreng|Warung Dramaga|3300
+5|Beras|Beras 5kg|Indomaret|69000
+6|Beras|Beras 5kg|Alfamart|68000
+7|Beras|Beras 5kg|Superindo|66500
+8|Beras|Beras 5kg|Pasar Dramaga|64000
+9|Beras|Beras 5kg|Pasar Anyar|63000
+10|Minyak Goreng|Minyak Goreng 1L|Indomaret|18500
+11|Minyak Goreng|Minyak Goreng 1L|Alfamart|18000
+12|Minyak Goreng|Minyak Goreng 1L|Superindo|17500
+13|Minyak Goreng|Minyak Goreng 1L|Pasar Anyar|17000
+14|Telur|Telur Ayam 1kg|Indomaret|30000
+15|Telur|Telur Ayam 1kg|Alfamart|29500
+16|Telur|Telur Ayam 1kg|Yogya|29000
+17|Telur|Telur Ayam 1kg|Pasar Dramaga|27500
+18|Telur|Telur Ayam 1kg|Pasar Anyar|27000
+19|Gula|Gulaku 1kg|Indomaret|17500
+20|Gula|Gulaku 1kg|Alfamart|17000
+21|Gula|Gulaku 1kg|Superindo|16500
+22|Gula|Gulaku 1kg|Pasar Anyar|16000
+23|Kopi|Kapal Api 165g|Indomaret|12500
+24|Kopi|Kapal Api 165g|Alfamart|12000
+25|Kopi|Kapal Api 165g|Superindo|11500
+26|Kopi|Kapal Api 165g|Warung Dramaga|12000
+27|Minuman|Aqua 600ml|Indomaret|3500
+28|Minuman|Aqua 600ml|Alfamart|3400
+29|Minuman|Aqua 600ml|Warung Dramaga|3000
+30|Sabun|Lifebuoy 100ml|Indomaret|4500
+31|Sabun|Lifebuoy 100ml|Alfamart|4300
+32|Sabun|Lifebuoy 100ml|Yogya|4400
+33|Sabun Cuci|Sunlight 800ml|Indomaret|14500
+34|Sabun Cuci|Sunlight 800ml|Alfamart|14000
+35|Sabun Cuci|Sunlight 800ml|Superindo|13500
+36|Sabun Cuci|Sunlight 800ml|Pasar Anyar|13000
+37|Elektronik|Mouse Wireless|Shopee|75000
+38|Elektronik|Mouse Wireless|Tokopedia|79000
+39|Elektronik|Mouse Wireless|Toko Komputer Dramaga|85000
+40|Elektronik|Flashdisk 32GB|Shopee|55000
+41|Elektronik|Flashdisk 32GB|Tokopedia|58000
+42|Elektronik|Flashdisk 32GB|Toko Komputer Dramaga|65000
+43|Mie Instan|Indomie Goreng|Indomaret|3700
+44|Telur|Telur Ayam 1kg|Indomaret|31500
+45|Beras|Beras 5kg|Pasar Anyar|64500
+46|Minyak Goreng|Minyak Goreng 1L|Alfamart|17500
