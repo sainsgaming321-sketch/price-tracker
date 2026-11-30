@@ -1,0 +1,67 @@
+LAPORAN PERBANDINGAN HARGA
+========================================
+
+Aqua 600ml
+  1. Warung Dramaga             Rp3.000
+  2. Alfamart                   Rp3.400
+  3. Indomaret                  Rp3.500
+
+Beras 5kg
+  1. Pasar Dramaga             Rp64.000
+  2. Pasar Anyar               Rp64.500
+  3. Superindo                 Rp66.500
+  4. Alfamart                  Rp68.000
+  5. Indomaret                 Rp69.000
+
+Flashdisk 32GB
+  1. Shopee                    Rp55.000
+  2. Tokopedia                 Rp58.000
+  3. Toko Komputer Dramaga     Rp65.000
+
+Gulaku 1kg
+  1. Pasar Anyar               Rp16.000
+  2. Superindo                 Rp16.500
+  3. Alfamart                  Rp17.000
+  4. Indomaret                 Rp17.500
+
+Indomie Goreng
+  1. Warung Dramaga             Rp3.300
+  2. Superindo                  Rp3.400
+  3. Alfamart                   Rp3.600
+  4. Indomaret                  Rp3.700
+
+Kapal Api 165g
+  1. Superindo                 Rp11.500
+  2. Alfamart                  Rp12.000
+  3. Warung Dramaga            Rp12.000
+  4. Indomaret                 Rp12.500
+
+Lifebuoy 100ml
+  1. Alfamart                   Rp4.300
+  2. Yogya                      Rp4.400
+  3. Indomaret                  Rp4.500
+
+Minyak Goreng 1L
+  1. Pasar Anyar               Rp17.000
+  2. Alfamart                  Rp17.500
+  3. Superindo                 Rp17.500
+  4. Indomaret                 Rp18.500
+
+Mouse Wireless
+  1. Shopee                    Rp75.000
+  2. Tokopedia                 Rp79.000
+  3. Toko Komputer Dramaga     Rp85.000
+
+Sunlight 800ml
+  1. Pasar Anyar               Rp13.000
+  2. Superindo                 Rp13.500
+  3. Alfamart                  Rp14.000
+  4. Indomaret                 Rp14.500
+
+Telur Ayam 1kg
+  1. Pasar Anyar               Rp27.000
+  2. Pasar Dramaga             Rp27.500
+  3. Yogya                     Rp29.000
+  4. Alfamart                  Rp29.500
+  5. Indomaret                 Rp31.500
+
